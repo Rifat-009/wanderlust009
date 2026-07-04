@@ -1,0 +1,8 @@
+{
+  "name": "Wanderlust Travel Portal",
+  "description": "A professional travel portal featuring responsive booking engine, interactive destination maps, real-time alerts, and Gemini AI travel curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
