@@ -1,10 +1,46 @@
-# Wanderlust Travel Portal
+<div align="center">
 
-Wanderlust Travel Portal is a professional React travel booking experience for curated Bangladesh and international trips. It combines hotel, flight, tour, and coach discovery with live travel utilities and a server-side Gemini itinerary curator.
+<img src="assets/banner.png" alt="Wanderlust009 Banner" width="100%">
 
-## Overview
+# 🌍 Wanderlust009
 
-The application is designed as a premium travel portal with a responsive booking interface, destination discovery, interactive map browsing, live weather and currency widgets, booking flows, and AI-assisted itinerary planning. The project uses a Vite React frontend with an Express server that supports the Gemini curation API and serves the production build.
+### Discover • Explore • Experience
+
+*A modern and responsive travel & tourism website designed to help travelers discover breathtaking destinations, plan memorable journeys, and explore the world through an intuitive user experience.*
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Responsive-Design-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/github/last-commit/Rifat-009/wanderlust009?style=for-the-badge"/>
+</p>
+
+</div>
+
+---
+
+# ✨ Overview
+
+**Wanderlust009** is a modern travel and tourism website that provides users with an engaging platform to discover beautiful destinations, browse travel packages, and explore unforgettable adventures.
+
+Built using modern front-end technologies, the project focuses on responsive design, clean layouts, smooth user interactions, and an enjoyable browsing experience across all devices.
+
+---
+
+# 🚀 Features
+
+- 🌎 Explore Popular Destinations
+- ✈️ Travel Package Showcase
+- 🏨 Hotel & Accommodation Sections
+- 📍 Destination Details
+- 🖼️ Beautiful Image Gallery
+- 🔍 Search-Friendly Layout
+- 📱 Fully Responsive Design
+- ⚡ Smooth Animations
+- 🎨 Modern User Interface
+- 💻 Cross-Browser Compatibility
+
 
 ## Key Features
 
